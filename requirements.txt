@@ -1,0 +1,9 @@
+ultralytics
+opencv-python
+cvzone
+numpy
+flask
+flask-cors
+flask-socketio
+gevent
+gevent-websocket
